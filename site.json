@@ -1,0 +1,10 @@
+{
+  "description": "Connects students, academicians, and industries for skill mapping, internships, and placements, fostering collaboration and career readiness.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
